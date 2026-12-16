@@ -53,8 +53,8 @@ homelab-soc-infrastructure/
 │   ├── vars/                            # Variable files (examples only)
 │   └── inventory/                       # Inventory examples
 ├── detection/                           # Wazuh detection engineering
-│   ├── rules/                           # Custom Wazuh rules
-│   │   ├── local_rules.xml              # Windows FP suppression, UniFi/UDM, WiFi attacks
+│   ├── rules/                           # Custom Wazuh rules (environment allowlists omitted)
+│   │   ├── local_rules.xml              # UniFi/UDM firewall, IDS/IPS, and WiFi attack rules
 │   │   ├── zeek_rules.xml               # Zeek network detection (50+ rules)
 │   │   └── rita_rules.xml               # RITA beacon/C2 detection
 │   ├── decoders/
@@ -96,7 +96,6 @@ Custom Wazuh detection rules, Zeek network monitoring decoders, RITA beacon anal
 
 | Category | Rule IDs | Description |
 |----------|----------|-------------|
-| Windows FP Suppression | 100001-100017 | Tuned whitelist rules reducing false positives |
 | UniFi/UDM Network | 100100-100137 | Firewall blocks, IDS/IPS, Tor, threat management, device offline |
 | CVE Detection | 100138-100142 | Symlink TOCTOU (CVE-2026-20677) on Linux + macOS |
 | DeepBlueCLI | 100150-100157 | Windows event log hunting — password spray, mimikatz, obfuscated PS, log clearing |

@@ -352,26 +352,6 @@
     <group>http_anomaly,</group>
   </rule>
 
-  <!-- WHITELIST RULES -->
-
-  <rule id="100480" level="0">
-    <if_sid>100301,100302,100303,100304,100306,100307</if_sid>
-    <field name="zeek.srcip" type="pcre2">^(10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.)</field>
-    <field name="zeek.dstip" type="pcre2">^(10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.)</field>
-    <description>Zeek: Internal traffic (suppressed)</description>
-  </rule>
-
-  <rule id="100481" level="0">
-    <if_sid>100301</if_sid>
-    <field name="zeek.dstport" type="pcre2">^123$</field>
-    <field name="zeek.dstip" type="pcre2">^(216\.239\.35\.|129\.6\.15\.)</field>
-    <description>Zeek: Known NTP server traffic (suppressed)</description>
-  </rule>
-
-  <rule id="100482" level="0">
-    <if_sid>100330</if_sid>
-    <field name="zeek.dstip" type="pcre2">^(8\.8\.(8\.8|4\.4)|1\.(1\.1\.1|0\.0\.1)|9\.9\.9\.9)$</field>
-    <description>Zeek: DNS failure to public resolver (suppressed)</description>
-  </rule>
+  <!-- Environment-specific network allowlist rules omitted from public portfolio -->
 
 </group>
