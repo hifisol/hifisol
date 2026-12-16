@@ -2,7 +2,7 @@
 
 **Security Engineer & IT Infrastructure Consultant** | Detection Engineering | SIEM & SOAR Architecture | Network Security | AI-Assisted SecOps
 
-Founder of **HiFi Solutions**, an IT & cybersecurity consulting practice focused on security monitoring, vulnerability management, CIS-aligned hardening, and resilient network infrastructure for small and mid-sized organizations in Northwest Indiana and remotely. I design, build, and operate production security systems end-to-end — from SIEM/NSM/EDR detection engineering and closed-loop SOAR containment to air-gapped security assessment appliances.
+Founder of **[HiFi Solutions Services, LLC](https://hifisolutions.services)**, an IT & cybersecurity consulting firm focused on security monitoring, vulnerability management, CIS-aligned hardening, and resilient network infrastructure for small and mid-sized organizations in Northwest Indiana and remotely. I design, build, and operate production security systems end-to-end — from SIEM/NSM/EDR detection engineering and closed-loop SOAR containment to air-gapped security assessment appliances.
 
 ---
 
@@ -56,6 +56,19 @@ Sanitized, client- and lab-tested reference implementations published directly i
 
 ---
 
+## Free Public Security Web Tools
+
+Browser-based security utilities built and hosted by HiFi Solutions (no sign-up required):
+
+| Tool | Description |
+|------|-------------|
+| [**PRISM**](https://prism.hifisolutions.services) | *Phishing Reconnaissance & Inspection Security Module* — URL & email header inspection, breach checks, and step-by-step data broker opt-out guides |
+| [**ScamShield**](https://scamshield.hifisolutions.services) | Phone number risk scoring (`0–100`) correlating FTC complaint data, carrier metadata, and community scam reports |
+| [**DECODE**](https://decode.hifisolutions.services) | *Digital Evidence & Certificate Object Decoding Engine* — 100% client-side Base64 payload decoding, JSON formatting, X.509 certificate parsing, and SAN extraction |
+| [**Cyber Intelligence Hub**](https://hifisolutions.services/intel/) | Curated live threat intelligence, vulnerability advisories, government alerts, and security briefings |
+
+---
+
 ## Selected Private Engineering Systems
 
 Active production and R&D platforms maintained in private repositories for operational security:
@@ -81,6 +94,14 @@ Active production and R&D platforms maintained in private repositories for opera
 
 ## Consulting & Contact
 
-Available for SMB & mid-market engagements including **CIS v8.1.2 Security Baseline Audits**, **Managed SIEM/EDR & Custom Detection Engineering**, **Segmented Network & Proxmox Architecture**, and **Active Directory Security Posture Reviews**.
+**HiFi Solutions Services, LLC** provides cybersecurity and IT infrastructure consulting for small and mid-sized businesses across **Northwest Indiana** and remotely:
 
+- **Security Assessments & Compliance:** Vulnerability assessments, **CIS Controls v8.1.2** & **NIST SP 800-53 / 800-171** mapping, defensive controls reviews, and Active Directory posture audits
+- **Managed Detection & Security Monitoring:** **Wazuh / Graylog SIEM**, **Zeek IDS**, and **Velociraptor EDR** deployment, custom MITRE ATT&CK rule engineering, and ongoing alert triage
+- **Network & Infrastructure Design:** Segmented VLAN/firewall architectures (**Ubiquiti UniFi**, **pfSense**, **Fortinet**), **Proxmox VE** virtualization, and structured infrastructure deployments
+
+**Get in Touch**
+- **Website:** [hifisolutions.services](https://hifisolutions.services)
+- **Book a Free Security Assessment:** [hifisolutions.services/#contact](https://hifisolutions.services/#contact)
+- **Email:** [info@hifisolutions.services](mailto:info@hifisolutions.services)
 - **LinkedIn:** [linkedin.com/in/halbert-farias](https://www.linkedin.com/in/halbert-farias)
